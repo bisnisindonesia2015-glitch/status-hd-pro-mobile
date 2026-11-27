@@ -1,0 +1,27 @@
+STATUS HD PRO MOBILE V0.5.3 — QUALITY FIX
+
+Tujuan versi ini: mengurangi blocking/pixelation dengan encoding H.264 dua-pass. Versi sebelumnya memakai preset ultrafast satu-pass; versi ini memakai preset fast dua-pass agar distribusi bitrate lebih efisien pada target ukuran yang sama.
+
+PENTING: target 9,5 MB tetap membatasi bitrate. Video yang panjang, banyak gerakan, detail halus, atau sumber yang sudah terkompresi dapat tetap tampak pecah. Tidak ada proses yang dapat mengembalikan detail yang tidak ada pada file asli. Untuk kualitas lebih tinggi, gunakan video sumber paling asli dan/atau durasi lebih pendek.
+
+CARA MENJALANKAN:
+1. Ekstrak ZIP ini ke folder baru (jangan timpa versi sebelumnya).
+2. Pastikan internet aktif saat pertama kali memasang dependency.
+3. Klik TEST-LOKAL.bat.
+4. Pastikan halaman menampilkan Mobile Edition · V0.5.3 beta.
+5. Alamat uji: http://127.0.0.1:5187/
+6. Biarkan jendela CMD terbuka. Hentikan dengan Ctrl+C.
+
+UJI YANG DISARANKAN:
+- Gunakan video asli SDR MP4/H.264 berdurasi 5–15 detik terlebih dahulu.
+- Pilih Natural, Fit 9:16, target 9,5 MB, audio AAC.
+- Bandingkan hasil unduhan di pemutar lokal dengan file asli, bukan hanya preview browser.
+- Jangan mengirim video melalui aplikasi chat lain sebelum menguji WhatsApp karena aplikasi perantara dapat mengompres ulang.
+
+CATATAN:
+- Ekspor memakai H.264, 1080x1920, 30 FPS, AAC 96 kbps bila audio dipertahankan.
+- Encoding 2-pass lebih lambat daripada 1-pass. Tetap buka tab dan jangan kunci layar selama pemrosesan.
+- Jika durasi video 30–60 detik, target 9,5 MB dapat memerlukan bitrate rendah dan kualitas tetap dapat berkurang.
+- HDR/Dolby Vision belum didukung. Gunakan SDR.
+- Pemrosesan berlangsung di perangkat/browser; tidak ada server cloud.
+- Versi ini belum diuji pada iPhone secara langsung.
